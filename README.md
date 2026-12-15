@@ -70,3 +70,4 @@ Sky libraries move to `%APPDATA%\On1\SkySwap\Libraries` and appear in the Sky Br
 On1 and Sky Swap AI are trademarks of On1 Software. Windows is a trademark of Microsoft Corporation. This page documents release history for On1 Sky Swap AI on Windows 10 and Windows 11.
 
 <!-- m:9c6bba795b -->
+
